@@ -65,3 +65,31 @@
 - Change Notes Rio: https://steamcommunity.com/sharedfiles/filedetails/changelog/3416057692
 - Wiki Rio Remastered: https://unturned.wiki.gg/wiki/Rio_de_Janeiro_Remastered
 - Restore Monarchy server index: https://restoremonarchy.com/servers?map=Rio+de+Janeiro+Remastered
+
+
+## Дополнительное исследование: камера, графика и погода — 21.12.2026
+
+### Нативные средства Unturned
+
+Официальные патчноуты описывают штатные first-person параметры: Arms Bobbing, Explosion Camera Shake, Damage Flinch, FirstPerson_RecoilMultiplier, FirstPerson_AimingRecoilMultiplier, FirstPerson_AimingZoomRecoilReduction, Viewmodel_AimingMisalignmentMultiplier и Viewmodel_AimingJumpLandMultiplier. Они позволяют сформировать более тяжёлую и менее аркадную подачу оружия, но не дают полноценной bodycam-линзы.
+
+Патчноуты также отмечают SMAA как дополнительный вариант сглаживания после обновления Unity 2022 LTS. Это штатная графическая опция, а не отдельный мод.
+
+### Погода и атмосферный звук
+
+Официальная документация Unturned WeatherAsset подтверждает настраиваемые параметры Ambient_Audio_Clip, Override_Fog, Override_Atmospheric_Fog, Shadow_Strength_Multiplier, Wind_Main и Effects. Эти данные относятся к созданию погодных ассетов/контента карты. Они не подтверждают существование универсального Workshop-мода для глобальной смены погоды на Rio.
+
+### Проверка ложного совпадения
+
+[UNRECORD] CAMERA (Workshop ID 3779403128) — мод для Garry's Mod, а не Unturned. Отброшен, не включать.
+
+### Решение
+
+Не добавлять новых Workshop ID без доказанной совместимости. Следующий реальный шаг — найти конкретные Unturned UI/audio/camera дополнения с прямыми Steam-страницами и проверить их зависимости; если таких нет, оставить чистую базу карты и использовать штатные игровые настройки. Bodycam lens effects пока не подтверждены.
+
+### Новые официальные источники
+
+- Unturned official patch notes / first-person options: https://store.steampowered.com/news/posts/?appids=304930&enddate=1759331843&feed=steam_community_announcements
+- Unturned official 3.25.10.0 notes (Unity 2022 LTS, SMAA): https://store.steampowered.com/news/posts/?appgroupname=Unturned&appids=304930&enddate=1769932800&feed=steam_community_announcements
+- Unturned modding docs — WeatherAsset: https://smartlydressedgames.github.io/Unturned-Docs/WeatherAsset.html
+- False match, Garry's Mod camera addon: https://steamcommunity.com/sharedfiles/filedetails/?id=3779403128
