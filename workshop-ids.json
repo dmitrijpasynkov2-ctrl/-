@@ -1,15 +1,15 @@
 {
   "game": "Unturned",
   "collection": "UNTURNED BODYCAM APOCALYPSE",
-  "map": "Arid",
+  "map": "Rio de Janeiro Remastered",
   "workshop_items": [
     {
-      "name": "Arid",
-      "workshop_id": "2683620106",
+      "name": "Rio de Janeiro Remastered",
+      "workshop_id": "3416057692",
       "type": "map",
-      "status": "verified",
-      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2683620106",
-      "notes": "Large 4096x4096 curated survival map with custom post-apocalyptic desert setting, over 800 custom items, multiple deadzones, NPC quests, bartering and crafting. The official map page says no separate Arid Assets download is required."
+      "status": "selected_pending_install_verification",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3416057692",
+      "notes": "Selected main map. Official curated Unturned map released in update 3.25.3.0. Steam Workshop page currently displays a removed/incompatible warning despite 2.09M subscribers and community server listings; fresh subscription/download must be tested before treating the pack as installable."
     }
   ]
 }
