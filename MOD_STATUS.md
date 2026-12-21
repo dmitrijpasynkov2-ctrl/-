@@ -48,3 +48,29 @@ Steam Workshop страница показывает сообщение об у�
 3. Проверить запуск карты и производительность.
 4. Подобрать совместимые UI, аудио и camera mods.
 5. Проверить зависимости и тестировать каждый мод отдельно.
+
+
+## Обновление: нативная настройка камеры и атмосферы (21.12.2026)
+
+### Подтверждено официальными патчноутами Unturned
+
+- В игре есть нативные параметры First-Person Arms Bobbing, Explosion Camera Shake и Damage Flinch. Это позволяет настроить более ощутимую handheld-подачу без стороннего camera plugin.
+- Серверные параметры включают FirstPerson_RecoilMultiplier, FirstPerson_AimingRecoilMultiplier, FirstPerson_AimingZoomRecoilReduction, Viewmodel_AimingMisalignmentMultiplier и Viewmodel_AimingJumpLandMultiplier.
+- Эти параметры управляют отдачей и смещением viewmodel/прицела; они не создают полноценную bodycam-оптику (fisheye, lens distortion, sensor grain, динамический motion blur).
+- В патчноутах также описан новый SMAA как дополнительный вариант сглаживания после обновления Unity 2022 LTS. Это настройка игры, а не Workshop-мод.
+
+### Погода и звук — возможности движка
+
+- Официальная документация моддинга описывает WeatherAsset: Ambient_Audio_Clip, Override_Fog, Override_Atmospheric_Fog, Shadow_Strength_Multiplier, Wind_Main и эффекты.
+- Это возможности авторов карт/погодных ассетов, а не готовый универсальный мод, который можно безопасно подключить к Rio одной подпиской.
+- Поэтому пока не добавлять погодные Workshop-паки без проверки, что они предназначены для Unturned и совместимы с Rio.
+
+### Отсеянный ложный кандидат
+
+- [UNRECORD] CAMERA (Workshop ID 3779403128) — аддон для Garry's Mod, не для Unturned. Не добавлять в сборку.
+
+### Вывод по текущему этапу
+
+- Реалистичность камеры будем строить сначала на штатных настройках Unturned: bobbing, recoil, camera shake и damage flinch.
+- Полноценный Bodycam-эффект не подтверждён как доступный готовый Unturned Workshop-мод. Не обещать fisheye/линзовые эффекты без отдельного проверенного решения.
+- Не менять список Workshop ID: ни один новый кандидат пока не прошёл проверку совместимости с Rio.
