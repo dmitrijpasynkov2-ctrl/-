@@ -62,3 +62,16 @@
 - Официальное объявление Unturned с инструкцией `File_IDs` и `Map Escalation`: https://store.steampowered.com/news/posts/?appgroupname=Unturned&appids=304930&enddate=1720019899&feed=steam_community_announcements
 - Escalation Stacking Mod (ID 3339976367): https://steamcommunity.com/sharedfiles/filedetails/?id=3339976367
 - Серверный список с Expansion и Stacking: https://restoremonarchy.com/servers/85568392936538243/workshop
+
+
+## Bodycam-камера и погода — дополнительная проверка
+
+- Поиск "bodycam camera" дал популярные совпадения для Garry's Mod, не для Unturned. Их нельзя использовать в этой сборке. Подтверждённого актуального client-side camera sway/bodycam Workshop-мода для Unturned + Escalation пока нет.
+- В Unturned уже есть штатные погодные системы: дождь/туман, грозы, снег и метели. Дополнительные типы погоды реализуются через Weather Assets и конфигурацию уровня; это работа с ассетами/настройками карты, а не универсальный графический Workshop-фильтр.
+- Параметры погоды зависят от того, как конкретная карта настроена на поддерживаемые погодные типы. Поэтому нельзя гарантировать, что команда или сторонний погодный аддон изменит погоду на Escalation без тестирования самой карты.
+- В текущем поиске не найдено проверенного клиентского Workshop-мода, который безопасно добавляет глобальные шейдеры, bodycam camera motion или переработанные погодные эффекты именно для Unturned + Escalation.
+
+Источники:
+- Unturned Weather: https://unturned.wiki.gg/wiki/Weather
+- Weather Assets documentation: https://unturned-docs.readthedocs.io/en/latest/assets/weather-asset.html
+- Level Config weather properties: https://unturned-docs.readthedocs.io/en/latest/mapping/level-config.html
