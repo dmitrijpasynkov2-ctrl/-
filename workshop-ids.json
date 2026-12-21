@@ -1,15 +1,15 @@
 {
   "game": "Unturned",
   "collection": "UNTURNED BODYCAM APOCALYPSE",
-  "map": "Escalation",
+  "map": "Arid",
   "workshop_items": [
     {
-      "name": "Escalation",
-      "workshop_id": "3251926587",
+      "name": "Arid",
+      "workshop_id": "2683620106",
       "type": "map",
       "status": "verified",
-      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3251926587",
-      "notes": "Core map; contains its own weapon arsenal, animations and sound design."
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2683620106",
+      "notes": "Large 4096x4096 curated survival map with custom post-apocalyptic desert setting, over 800 custom items, multiple deadzones, NPC quests, bartering and crafting. The official map page says no separate Arid Assets download is required."
     }
   ]
 }
