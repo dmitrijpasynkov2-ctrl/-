@@ -1,0 +1,15 @@
+{
+  "game": "Unturned",
+  "collection": "UNTURNED BODYCAM APOCALYPSE",
+  "map": "Escalation",
+  "workshop_items": [
+    {
+      "name": "Escalation",
+      "workshop_id": "3251926587",
+      "type": "map",
+      "status": "verified",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3251926587",
+      "notes": "Core map; contains its own weapon arsenal, animations and sound design."
+    }
+  ]
+}
