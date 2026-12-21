@@ -93,3 +93,10 @@
 - Unturned official 3.25.10.0 notes (Unity 2022 LTS, SMAA): https://store.steampowered.com/news/posts/?appgroupname=Unturned&appids=304930&enddate=1769932800&feed=steam_community_announcements
 - Unturned modding docs — WeatherAsset: https://smartlydressedgames.github.io/Unturned-Docs/WeatherAsset.html
 - False match, Garry's Mod camera addon: https://steamcommunity.com/sharedfiles/filedetails/?id=3779403128
+
+
+### Дополнительная проверка Workshop camera/UI (21.12.2026)
+
+- Найденные Unturned Camera Mod / Camera Mod 2 — это RP/CCTV-системы с размещаемыми камерами и наблюдением, а не first-person bodycam camera replacement. В описании Camera Mod 2 есть предупреждение о заметной нагрузке на клиент и сервер. Для одиночной атмосферной сборки Rio не подходят; не включать.
+- По точечному поиску не найден подтверждённый универсальный Unturned audio overhaul, погодный мод или first-person camera replacement, совместимый с Rio Remastered.
+- Не добавлять tactical apparel/weapon collections только ради реализма: они добавляют предметы, а не меняют визуальную подачу; Rio уже имеет большой собственный предметный и оружейный набор.
