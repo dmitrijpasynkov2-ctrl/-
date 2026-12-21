@@ -75,3 +75,22 @@
 - Unturned Weather: https://unturned.wiki.gg/wiki/Weather
 - Weather Assets documentation: https://unturned-docs.readthedocs.io/en/latest/assets/weather-asset.html
 - Level Config weather properties: https://unturned-docs.readthedocs.io/en/latest/mapping/level-config.html
+
+
+## Проверка актуальных серверов Escalation — 21.12.2026
+
+### Подтверждённые серверные наборы
+- На действующем сервере **[EU] Infected #6** с картой Escalation обнаружены 4 Workshop items: Escalation, Infected UI (16.9 MB), Escalation Stacking Mod (1.4 MB), PSBEx | Infected (979 KB). Сервер использует Unturned 3.26.3.16 и RocketMod 4.9.3.18. Это подтверждает реальное использование, но два из трёх аддонов требуют проверки ID и того, нужны ли они в одиночной игре.
+- На сервере **DeadAlive Escalation PVE #7** обнаружены Escalation, Vanilla Vehicles Legacy, DeadAlive Clothing и Escalation Stacking Mod. Это показывает, что Stacking Mod фактически загружается на работающих серверах Escalation, хотя статус его Workshop-страницы противоречив. Пока не добавлять в одиночный пак без прямого подтверждения доступности и совместимости.
+- Список серверов показывает, что Infected UI используется на 25 серверах, Escalation Stacking Mod — на 43, Nordic Essentials Effects и Nordic Armory — по одному серверу. Это данные серверного мониторинга, не гарантия совместимости/качества для одиночной игры.
+
+### Полезная настройка камеры (без модов)
+- В официальном обновлении Unturned 3.28 добавлены настройки Viewmodel_AimingZoomRecoilReduction, Viewmodel_AimingMisalignmentMultiplier, Viewmodel_AimingJumpLandMultiplier, а также отключение motion sickness effects. В обновлении 3.25.8 добавлена отдельная настройка First-Person Arms Bobbing и возможность отключать camera shake / damage flinch на сервере.
+- Эти штатные настройки позволяют приблизить ощущение bodycam без стороннего camera mod. Их следует тестировать отдельно: слишком сильное покачивание ухудшает прицеливание и может вызывать дискомфорт.
+- Официальное обновление 3.25.8 добавило шаги зомби и ползунок их громкости, что уже улучшает атмосферу без модов.
+
+Источники:
+- Мониторинг серверов Escalation и список аддонов: https://www.restoremonarchy.com/servers?hasworkshop=true&map=escalation&pluginframework=rm
+- EU Infected server: https://www.restoremonarchy.com/servers/85568392935927647
+- DeadAlive PVE server: https://www.restoremonarchy.com/servers/85568392925889739
+- Официальные обновления Unturned: https://store.steampowered.com/news/posts/?appgroupname=unturned&appids=304930&enddate=1757617659&feed=steam_community_announcements
