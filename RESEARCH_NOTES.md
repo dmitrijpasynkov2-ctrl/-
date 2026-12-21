@@ -94,3 +94,15 @@
 - EU Infected server: https://www.restoremonarchy.com/servers/85568392935927647
 - DeadAlive PVE server: https://www.restoremonarchy.com/servers/85568392925889739
 - Официальные обновления Unturned: https://store.steampowered.com/news/posts/?appgroupname=unturned&appids=304930&enddate=1757617659&feed=steam_community_announcements
+
+
+## Уточнение по Escalation Expansion Mod — 21.12.2026
+
+- Мониторинг серверов показывает Escalation Expansion Mod как отдельный Workshop item размером 36.0 MB, использовавшийся на 3–4 серверах и обновлявшийся в октябре 2026 года. Это подтверждает, что мод существует и используется с Escalation.
+- Точный Workshop ID и публичная прямая страница Steam в доступных результатах пока не получены. Не добавлять ID по догадке.
+- Escalation Stacking Mod (3339976367) остаётся исключённым из пользовательского пакета: несмотря на серверную статистику и свежую дату изменения, Steam-страница показывает удаление/несовместимость. Для dedicated server его нельзя считать надёжным элементом установки.
+- В текущем серверном списке есть ещё несколько UI/предметных дополнений (Infected UI, PSBEx | Infected, DarkDamageDetector, Player Stats UI, HPBar, KillFeed++), но они не улучшают графику/анимации зомби и не должны засорять минималистичную bodycam-сборку без конкретной игровой пользы.
+
+Дополнительные источники:
+- Список Workshop items Pandahut #342: https://www.restoremonarchy.com/servers/85568392936538243/embed
+- Поиск серверов Escalation по конкретным Workshop ID: https://www.restoremonarchy.com/servers?hasworkshop=true&map=Escalation
